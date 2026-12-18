@@ -1,0 +1,9 @@
+[package]
+name = "cellcue"
+version = "0.1.0"
+edition = "2024"
+description = "A lightweight wireless peripheral battery monitor for Windows."
+repository = "https://github.com/badukucuk/cellcue"
+license = "Apache-2.0"
+
+[dependencies]
