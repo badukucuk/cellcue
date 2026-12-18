@@ -6,7 +6,10 @@ fn main() -> HidResult<()> {
     let api = HidApi::new()?;
 
     match atk::open_receiver(&api)? {
-        Some(_receiver) => println!("ATK wireless receiver connected."),
+        Some(receiver) => match atk::read_battery_level(&receiver)? {
+            Some(percentage) => println!("Battery: {percentage}%"),
+            None => println!("Battery level unavailable."),
+        },
         None => println!("ATK wireless receiver not found."),
     }
 
