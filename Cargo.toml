@@ -7,3 +7,4 @@ repository = "https://github.com/badukucuk/cellcue"
 license = "Apache-2.0"
 
 [dependencies]
+hidapi = "2.6.7"
